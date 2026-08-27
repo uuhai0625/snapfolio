@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SnapFolio プライバシーポリシー</title>
+<style>
+  body { max-width: 720px; margin: 40px auto; padding: 0 20px; font-family: -apple-system, "Segoe UI", system-ui, sans-serif; line-height: 1.7; color: #1a1a1a; }
+  h1 { font-size: 22px; }
+  h2 { font-size: 16px; margin-top: 32px; border-bottom: 1px solid #e2e2df; padding-bottom: 6px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th, td { border: 1px solid #e2e2df; padding: 8px 10px; text-align: left; font-size: 14px; }
+  th { background: #f7f7f5; }
+  .updated { color: #6b6b66; font-size: 13px; }
+  a { color: #2f6fed; }
+</style>
+</head>
+<body>
+
+<h1>SnapFolio プライバシーポリシー</h1>
+<p class="updated">最終更新日: 2026年8月28日</p>
+
+<p>SnapFolio(以下「本拡張機能」)は、ユーザーのプライバシーを尊重し、以下の方針でデータを取り扱います。</p>
+
+<h2>収集する情報</h2>
+<p>本拡張機能は、ユーザーが自ら撮影操作を行ったスクリーンショット画像・注釈内容のみを扱います。これらのデータは<strong>ユーザーが操作しているブラウザ内(画像本体はIndexedDB、サムネイル・設定はchrome.storage.local)にのみ保存され</strong>、開発者を含む第三者のサーバーには一切送信されません。</p>
+
+<p>本拡張機能は以下を行いません。</p>
+<ul>
+  <li>ユーザーの閲覧履歴・ページ内容の収集・記録</li>
+  <li>外部サーバーへのスクリーンショット画像・ページ内容の送信・アップロード</li>
+  <li>Webページのスクレイピング・自動収集</li>
+  <li>広告目的でのトラッキング</li>
+</ul>
+
+<h2>なぜ全てのWebサイトへのアクセス権限が必要か</h2>
+<p>本拡張機能は「ページ全体のスクリーンショット」機能のため、ユーザーが開いているどのWebページでもスクロール位置の取得・固定要素の一時非表示化を行える必要があり、そのために全サイトへのアクセス権限(host permissions)を要求します。この権限は<strong>ユーザーが拡張機能を操作した対象ページのスクリーンショット撮影のためだけ</strong>に使用され、閲覧内容の記録・収集・外部送信には一切使用しません。</p>
+
+<h2>決済に関する情報</h2>
+<p>買い切り版へのアップグレードを選択した場合のみ、決済処理を<a href="https://extensionpay.com" target="_blank" rel="noopener">ExtensionPay</a>(決済代行、Stripe連携)経由で行います。この際、メールアドレス・支払い情報はExtensionPay/Stripeが直接取り扱い、本拡張機能の開発者はカード情報等の決済詳細を保持・閲覧しません。決済状態(有料/無料)の確認のみ、ExtensionPayのAPIとの通信で行われます。</p>
+<p>ExtensionPay・Stripeそれぞれのプライバシーポリシーもあわせてご確認ください。</p>
+<ul>
+  <li>ExtensionPay: <a href="https://extensionpay.com" target="_blank" rel="noopener">https://extensionpay.com</a></li>
+  <li>Stripe: <a href="https://stripe.com/jp/privacy" target="_blank" rel="noopener">https://stripe.com/jp/privacy</a></li>
+</ul>
+
+<h2>データの削除</h2>
+<p>保存したスクリーンショットデータは、拡張機能をアンインストールすることで完全に削除されます(IndexedDB・chrome.storage.localはアンインストール時にブラウザが自動的に消去します)。個々の撮影データは、拡張機能の操作画面から随時削除できます。</p>
+
+<h2>権限の使用目的</h2>
+<table>
+  <tr><th>権限</th><th>使用目的</th></tr>
+  <tr><td><code>storage</code></td><td>撮影履歴のメタデータ・設定をブラウザのローカルストレージに保存するため</td></tr>
+  <tr><td><code>tabs</code></td><td>撮影対象タブの特定、キャプチャ完了後の編集タブへの画面切り替えのため</td></tr>
+  <tr><td><code>downloads</code></td><td>撮影した画像・PDFをファイルとして保存するため</td></tr>
+  <tr><td><code>alarms</code></td><td>ページ全体のスクリーンショット撮影中、処理が中断されないようにするため</td></tr>
+  <tr><td><code>unlimitedStorage</code></td><td>高解像度のスクリーンショット画像をローカルに保存するため</td></tr>
+  <tr><td>host permissions(全サイト)</td><td>撮影対象ページのスクロール制御・固定要素の一時非表示化のため。前述の通り、この権限を閲覧内容の収集・送信に使うことはありません</td></tr>
+</table>
+
+<h2>お問い合わせ</h2>
+<p>本ポリシーに関するご質問は、Chrome Web Storeの開発者連絡先までお願いします。</p>
+
+</body>
+</html>
